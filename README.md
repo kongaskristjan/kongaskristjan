@@ -9,7 +9,7 @@ I build tools for peering inside neural networks, tinker with reinforcement lear
   <tr>
     <td align="center" valign="top">
       <a href="https://github.com/kongaskristjan/nansense">
-        <img src="https://raw.githubusercontent.com/kongaskristjan/nansense/main/assets/docs/images/max_activations_imagenette.png" height="130" alt="nansense"><br>
+        <img src="https://raw.githubusercontent.com/kongaskristjan/nansense/main/docs/images/max_activations_imagenette.png" height="130" alt="nansense"><br>
         <b>🔬 nansense</b>
       </a><br>
       <sub>See inside your net as it trains</sub>
@@ -40,12 +40,12 @@ I build tools for peering inside neural networks, tinker with reinforcement lear
 Pause your training loop, step batch-by-batch, and **time-travel between epochs** while watching every layer's activations, gradients, weights and optimizer state — live, with nothing written to disk. Run deep dream or Grad-CAM on the paused model to ask what a neuron has really learned.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kongaskristjan/nansense/main/assets/docs/images/ui.png" width="80%" alt="nansense UI on CIFAR"><br>
+  <img src="https://raw.githubusercontent.com/kongaskristjan/nansense/main/docs/images/ui.png" width="80%" alt="nansense UI on CIFAR"><br>
   <sub><em>The live debugger UI, training on CIFAR.</em></sub>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kongaskristjan/nansense/main/assets/docs/images/deep_dream_mnist.png" width="80%" alt="deep dream MNIST"><br>
+  <img src="https://raw.githubusercontent.com/kongaskristjan/nansense/main/docs/images/deep_dream_mnist.png" width="80%" alt="deep dream MNIST"><br>
   <sub><em>MNIST digits deep-dreamed straight out of the output neurons.</em></sub>
 </p>
 
